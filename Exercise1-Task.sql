@@ -9,5 +9,6 @@
 
 4.Find the title and year of each film.
  select Title,Year from Movies;
+
 5. Find all the information about each film.
  select * from Movies;
